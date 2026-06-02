@@ -1,0 +1,16 @@
+{
+  "name": "xhs-note-start-skill",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/core",
+    "packages/cli",
+    "packages/web"
+  ],
+  "scripts": {
+    "build": "npm run build -w packages/core && npm run build -w packages/cli",
+    "dev": "npm run dev -w packages/cli",
+    "generate": "npm run generate -w packages/cli",
+    "preview": "npm run preview -w packages/cli"
+  }
+}

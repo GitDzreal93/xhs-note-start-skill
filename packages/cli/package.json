@@ -1,0 +1,26 @@
+{
+  "name": "@xhs-card/cli",
+  "version": "1.0.0",
+  "private": true,
+  
+  "main": "./dist/index.js",
+  "bin": {
+    "xhs-card": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "generate": "node dist/index.js generate",
+    "preview": "node dist/index.js preview"
+  },
+  "dependencies": {
+    "@xhs-card/core": "*",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "open": "^10.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}

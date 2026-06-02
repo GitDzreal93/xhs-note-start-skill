@@ -1,0 +1,9 @@
+{
+  "name": "@xhs-card/web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 5173",
+    "open": "open index.html"
+  }
+}
